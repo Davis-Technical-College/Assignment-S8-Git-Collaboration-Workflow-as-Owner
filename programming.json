@@ -1,0 +1,14 @@
+[
+  {
+    "activity": "practice JavaScript callbacks and JSON",
+    "category": "Programming Class"
+  },
+  {
+    "activity": "learn DOM manipulation with querySelector",
+    "category": "Programming Class"
+  },
+  {
+    "activity": "build small projects with HTML, CSS, and JS",
+    "category": "Programming Class"
+  }
+]
